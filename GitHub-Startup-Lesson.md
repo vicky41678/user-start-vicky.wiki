@@ -39,10 +39,10 @@ Open the link symbol. Write in your email address. Then in the URL write 'mailto
 
 <div align="left">
 
-      <a href=" https://www.youtube.com/watch?v=V54HBr7nXGs ">
+<a href=" https://www.youtube.com/watch?v=V54HBr7nXGs ">
 
-         <img src="https://img.youtube.com/vi/ V54HBr7nXGs /0.jpg" style="width:100%;">
+<img src="https://img.youtube.com/vi/ V54HBr7nXGs /0.jpg" style="width:100%;">
 
-      </a>
+</a>
 
 </div>
