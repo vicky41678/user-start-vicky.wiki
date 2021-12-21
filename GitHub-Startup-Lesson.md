@@ -4,6 +4,7 @@
 3. [Create a table](##Create-a-table)
 4. [Create an image](##Create-an-image)
 5. [Link your email address](##Link-your-email-address)
+6. [Creating a link to a YouTube video](##Creating-a-link-to-a-YouTube-video)
 
 # Creating your page
 
@@ -33,3 +34,15 @@ From your wiki page, edit function, go to the 'write' tab and using the link sym
 
 Open the link symbol. Write in your email address. Then in the URL write 'mailto:' followed by your email address. This creates the correct syntax to show your email address as follows:
 [victoria.lockyer@bytron.aero](mailto:victoria.lockyer@bytron.aero)
+
+## Creating a link to a YouTube video
+
+<div align="left">
+
+      <a href="https://www.youtube.com/watch?v=V54HBr7nXGs">
+
+         <img src="https://img.youtube.com/vi/V54HBr7nXGs/0.jpg" style="width:100%;">
+
+      </a>
+
+</div>
