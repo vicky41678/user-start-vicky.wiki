@@ -7,3 +7,9 @@ To create a table in GitHub, the correct syntax can be seen in the 'Write' tab o
 | Column 1 | Column 2 | Column 3 |
 --- | --- | ---
 | Column 1 text | Column 2 text | Column 3 text |
+
+To upload an image you need to first have the image saved to your computer. This then needs to be uploaded to your Wiki. You can do this using the 'Code' tab. Upload the image and then 'commit changes'. 
+You can then right click on the image and copy the link address. 
+From your wiki page, edit function, go to the 'write' tab and using the link symbol, paste the URL for your image. Also add in the 'Alt Text' as a description of your image. The URL is inside brackets and this is prefixed with ![Alt text]
+
+![RAF Tornado ZA600](https://github.com/vicky41678/user-start-vicky/blob/main/ZA600.jpeg)
