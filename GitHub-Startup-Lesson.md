@@ -1,11 +1,11 @@
 # Table of Contents
-1. [My Topic Title](#Creating-your-page)
-2. [My topic subtitle](##Creating-titles-and-subtitles)
-3. [My topic subtitle](##Create-a-table)
-4. [My topic subtitle](##Create-an-image)
-5. [My topic subtitle](##Link-your-email-address)
+1. [Creating your page](#Creating-your-page)
+2. [Creating titles and subtitles](##Creating-titles-and-subtitles)
+3. [Create a table](##Create-a-table)
+4. [Create an image](##Create-an-image)
+5. [Link your email address](##Link-your-email-address)
 
-#Creating your page
+# Creating your page
 
 ## Creating titles and subtitles
 
