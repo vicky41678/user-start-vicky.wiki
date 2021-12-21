@@ -10,8 +10,8 @@
 
 ## Creating titles and subtitles
 
-To create a main heading the text is prefixed using h1
-To create a Sub-title the text is prefixed using h2
+To create a main heading the text is prefixed using h1.
+To create a Sub-title the text is prefixed using h2.
 I can now start entering my text to create a document. 
 
 ## Create a table
