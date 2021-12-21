@@ -2,11 +2,15 @@
 ## Enter a Sub-title prefixed with h2
 I can now start entering my text to create a document. 
 
+## Create a table
+
 To create a table in GitHub, the correct syntax can be seen in the 'Write' tab of the Edit feature:
 
 | Column 1 | Column 2 | Column 3 |
 --- | --- | ---
 | Column 1 text | Column 2 text | Column 3 text |
+
+## Create an image
 
 To upload an image you need to first have the image saved to your computer. This then needs to be uploaded to your Wiki. You can do this using the 'Code' tab. Upload the image and then 'commit changes'. 
 You can then right click on the image and copy the link address. 
