@@ -37,17 +37,7 @@ Open the link symbol. Write in your email address. Then in the URL write 'mailto
 
 ## Creating a link to a YouTube video
 
-To create a link to a video, the syntax is:
-
-"<div align="left">
-
-<a href=" link to my video ">
-
-<img src="https://img.youtube.com/vi/ the last part of my link /0.jpg" style="width:100%;">
-
-</a>
-
-</div>"
+To create a link to a video, the syntax can be seen in the from edit / Write screen:
 
 Below is a link to ZA600 - Thanks for the Memories
 <div align="left">
