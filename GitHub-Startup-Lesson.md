@@ -39,7 +39,7 @@ Open the link symbol. Write in your email address. Then in the URL write 'mailto
 
 To create a link to a video, the syntax is:
 
-<div align="left">
+"<div align="left">
 
 <a href=" link to my video ">
 
@@ -47,7 +47,7 @@ To create a link to a video, the syntax is:
 
 </a>
 
-</div>
+</div>"
 
 Below is a link to ZA600 - Thanks for the Memories
 <div align="left">
