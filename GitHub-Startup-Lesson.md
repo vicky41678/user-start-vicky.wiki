@@ -17,3 +17,8 @@ You can then right click on the image and copy the link address.
 From your wiki page, edit function, go to the 'write' tab and using the link symbol, paste the URL for your image. Also add in the 'Alt Text' as a description of your image. The URL is inside brackets and this is prefixed with ![Alt text]
 
 ![RAF Tornado ZA600](https://github.com/vicky41678/user-start-vicky/blob/main/ZA600.jpeg)
+
+## Link your email address
+
+Open the link symbol. Write in your email address. Then in the URL write 'mailto:' followed by your email address. This creates the correct syntax to show your email address as follows:
+[victoria.lockyer@bytron.aero](mailto:victoria.lockyer@bytron.aero)
