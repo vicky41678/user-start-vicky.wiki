@@ -35,6 +35,10 @@ From your wiki page, edit function, go to the 'write' tab and using the link sym
 Open the link option. Write in your email address. Then in the URL write 'mailto:' followed by your email address. This creates the correct syntax to show your email address :e-mail:
 [victoria.lockyer@bytron.aero](mailto:victoria.lockyer@bytron.aero)
 
+## Sound
+
+I can even make a sound! 
+/play tada
 ## Creating a link to a YouTube video
 
 To create a link to a video, the syntax can be seen in the edit / Write screen:
